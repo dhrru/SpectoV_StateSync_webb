@@ -1,0 +1,168 @@
+{
+  "sessions": {
+    "A2DD7420": {
+      "state": {
+        "workflowStage": "publishing",
+        "dashboardTitle": "My Dashboard",
+        "widgets": [],
+        "selectedWidget": null,
+        "scrollY": 0,
+        "zoom": 106,
+        "notes": "",
+        "unsavedWork": {
+          "_merged": true,
+          "lastAdded": "1796505870385",
+          "editingWidget": "1796505821338"
+        },
+        "_ts": 1796505873804,
+        "_device": "DEV-089UK",
+        "lastDevice": "DEV-089UK",
+        "resolvedAt": 1796505877257,
+        "conflictResolved": false
+      },
+      "createdAt": 1796368406388,
+      "updatedAt": 1796505877257
+    },
+    "null": {
+      "state": {
+        "workflowStage": "publishing",
+        "dashboardTitle": "My Dashboard",
+        "widgets": [
+          {
+            "id": "1796369254533",
+            "type": "chart",
+            "title": "Sale-chart",
+            "x": 0,
+            "y": 0,
+            "content": {
+              "data": [
+                20,
+                40,
+                30,
+                55,
+                45,
+                60,
+                35
+              ]
+            },
+            "createdBy": "DEV-089UK",
+            "createdAt": 1796369254533
+          },
+          {
+            "id": "1796369542183",
+            "type": "text",
+            "title": "changes",
+            "x": 1,
+            "y": 1,
+            "content": {
+              "body": "Enter text here..."
+            },
+            "createdBy": "DEV-089UK",
+            "createdAt": 1796369542183
+          },
+          {
+            "id": "1796369944651",
+            "type": "text",
+            "title": "T",
+            "x": 1,
+            "y": 1,
+            "content": {
+              "body": "Enter text here..."
+            },
+            "createdBy": "DEV-089UK",
+            "createdAt": 1796369944651
+          }
+        ],
+        "selectedWidget": "1796369944651",
+        "scrollY": 0,
+        "zoom": 106,
+        "notes": "",
+        "unsavedWork": {
+          "_merged": true,
+          "lastAdded": "1796369944651",
+          "editingWidget": "1796369944651",
+          "notes": "i made change in tab-1"
+        },
+        "_ts": 1796369948428,
+        "_device": "DEV-089UK",
+        "lastDevice": "DEV-089UK",
+        "resolvedAt": 1796369978599,
+        "conflictResolved": false
+      },
+      "createdAt": 1796369616163,
+      "updatedAt": 1796369978600
+    },
+    "E469A3AE": {
+      "state": null,
+      "createdAt": 1796499314744
+    },
+    "AE741EE8": {
+      "state": {
+        "workflowStage": "designing",
+        "dashboardTitle": "My Dashboard",
+        "widgets": [
+          {
+            "id": "1796517836005",
+            "type": "table",
+            "title": "Table Widget",
+            "x": 0,
+            "y": 0,
+            "content": {
+              "rows": 3,
+              "cols": 3
+            },
+            "createdBy": "DEV-UI4DG",
+            "createdAt": 1796517836006
+          },
+          {
+            "id": "1796517837190",
+            "type": "chart",
+            "title": "Chart Widget",
+            "x": 0,
+            "y": 1,
+            "content": {
+              "data": [
+                20,
+                40,
+                30,
+                55,
+                45,
+                60,
+                35
+              ]
+            },
+            "createdBy": "DEV-UI4DG",
+            "createdAt": 1796517837190
+          },
+          {
+            "id": "1796517838468",
+            "type": "metric",
+            "title": "Metric Widget",
+            "x": 2,
+            "y": 2,
+            "content": {
+              "value": 0,
+              "label": "Metric"
+            },
+            "createdBy": "DEV-UI4DG",
+            "createdAt": 1796517838468
+          }
+        ],
+        "selectedWidget": "1796517838468",
+        "scrollY": 0,
+        "zoom": 121,
+        "notes": "",
+        "unsavedWork": {
+          "lastAdded": "1796517838468",
+          "editingWidget": "1796517756643"
+        },
+        "_ts": 1796517838468,
+        "_device": "DEV-UI4DG",
+        "lastDevice": "DEV-UI4DG",
+        "resolvedAt": 1796517854733
+      },
+      "createdAt": 1796512487155,
+      "updatedAt": 1796517854734
+    }
+  }
+}
